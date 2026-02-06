@@ -1,0 +1,5 @@
+{
+  "userId": 1,
+  "title": "Post créé depuis un fichier JSON",
+  "body": "Contenu du post chargé depuis new-post.json"
+}
